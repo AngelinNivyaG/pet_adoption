@@ -1,0 +1,129 @@
+{
+  "DonatedPets": [
+    {
+      "id": "1",
+      "name": "Bruno",
+      "type": "Dog",
+      "age": "3",
+      "image": "https://example.com/dog.jpg",
+      "description": "Friendly Labrador"
+    },
+    {
+      "id": "db31",
+      "name": "jackey",
+      "type": "dog",
+      "age": "2",
+      "image": "https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg",
+      "description": "caring dog"
+    },
+    {
+      "id": "a6b1",
+      "name": "tom",
+      "type": "dog",
+      "age": "2",
+      "image": "https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg",
+      "description": ""
+    },
+    {
+      "id": "c019",
+      "name": "cheetha",
+      "type": "dog",
+      "age": "1",
+      "image": "https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg",
+      "description": ""
+    },
+    {
+      "id": "b415",
+      "name": "aa",
+      "type": "dog",
+      "age": "1",
+      "image": "https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg",
+      "description": ""
+    },
+    {
+      "id": "5dd3",
+      "name": "bb",
+      "type": "dog",
+      "age": "1",
+      "image": "https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg",
+      "description": ""
+    },
+    {
+      "id": "9652",
+      "name": "cc",
+      "type": "dog",
+      "age": "1",
+      "image": "https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg",
+      "description": "sdfgui"
+    },
+    {
+      "id": "f2ff",
+      "name": "ads",
+      "type": "dog",
+      "age": "1",
+      "image": "https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg",
+      "description": ""
+    },
+    {
+      "id": "704b",
+      "name": "pp",
+      "type": "dog",
+      "age": "1",
+      "image": "https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg",
+      "description": ""
+    },
+    {
+      "id": "1fcb",
+      "name": "hh",
+      "type": "dog",
+      "age": "1",
+      "image": "https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg",
+      "description": ""
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "User One",
+      "email": "user1@example.com",
+      "password": "1234",
+      "role": "user"
+    },
+    {
+      "id": "2",
+      "name": "Admin",
+      "email": "admin@pets.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "8694",
+      "name": "ANGELIN NIVYA G",
+      "email": "angelinnivya2004@gmail.com",
+      "password": "1234567",
+      "role": "user"
+    },
+    {
+      "id": "c719",
+      "name": "Angelin Nivya G",
+      "email": "22cs006@drngpit.ac.in",
+      "password": "112233",
+      "role": "admin"
+    }
+  ],
+  "AdoptionRequests": [
+    {
+      "id": "37cf",
+      "fullName": "Angelin Nivya G",
+      "email": "angelinnivya2004@gmail.com",
+      "mobile": "6384173736",
+      "address": "gandhi nagar",
+      "city": "Coimbatore",
+      "petId": "jackey",
+      "experience": "First-time",
+      "hasOtherPets": "No",
+      "reason": "because i love pets",
+      "agreeToTerms": true
+    }
+  ]
+}
